@@ -1,1 +1,1 @@
-Welcome to the wlm-poland-to-wikidata wiki!
+Spreadsheet with data: https://www.dropbox.com/s/lgexlm5we0ol1d5/pl_pl.ods?dl=0
